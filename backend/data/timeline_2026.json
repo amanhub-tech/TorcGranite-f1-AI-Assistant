@@ -1,0 +1,7268 @@
+[
+  {
+    "driver": "NOR",
+    "lap": 1,
+    "position": 1,
+    "lap_time": "0 days 00:01:26.181000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 2,
+    "position": 13,
+    "lap_time": "0 days 00:01:37.774000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 3,
+    "position": 14,
+    "lap_time": "0 days 00:01:24.075000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 4,
+    "position": 14,
+    "lap_time": "0 days 00:01:21.170000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 5,
+    "position": 14,
+    "lap_time": "0 days 00:01:18.603000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 6,
+    "position": 14,
+    "lap_time": "0 days 00:01:19.343000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 7,
+    "position": 13,
+    "lap_time": "0 days 00:01:18.079000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 8,
+    "position": 11,
+    "lap_time": "0 days 00:01:18.027000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 9,
+    "position": 11,
+    "lap_time": "0 days 00:01:17.106000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 10,
+    "position": 11,
+    "lap_time": "0 days 00:01:17.226000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 11,
+    "position": 9,
+    "lap_time": "0 days 00:01:17.933000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 12,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.868000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 13,
+    "position": 9,
+    "lap_time": "0 days 00:01:17.680000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 14,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.801000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 15,
+    "position": 14,
+    "lap_time": "0 days 00:01:38.836000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 16,
+    "position": 14,
+    "lap_time": "0 days 00:01:23.114000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 17,
+    "position": 14,
+    "lap_time": "0 days 00:01:17.206000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 18,
+    "position": 13,
+    "lap_time": "0 days 00:01:18.118000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 19,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.877000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 20,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.598000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 21,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.974000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 22,
+    "position": 12,
+    "lap_time": "0 days 00:01:17.029000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 23,
+    "position": 12,
+    "lap_time": "0 days 00:01:19.051000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 24,
+    "position": 12,
+    "lap_time": "0 days 00:01:17.212000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 25,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.692000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 26,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.454000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 27,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.187000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 28,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.169000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 29,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.238000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 30,
+    "position": 9,
+    "lap_time": "0 days 00:01:42.958000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 31,
+    "position": 9,
+    "lap_time": "0 days 00:01:43.679000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 32,
+    "position": 9,
+    "lap_time": "0 days 00:01:18.818000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 33,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.514000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 34,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.797000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 35,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.614000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 36,
+    "position": 8,
+    "lap_time": "0 days 00:01:15.845000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 37,
+    "position": 8,
+    "lap_time": "0 days 00:01:16.361000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 38,
+    "position": 8,
+    "lap_time": "0 days 00:01:16.014000"
+  },
+  {
+    "driver": "NOR",
+    "lap": 39,
+    "position": null,
+    "lap_time": "NaT"
+  },
+  {
+    "driver": "GAS",
+    "lap": 1,
+    "position": 12,
+    "lap_time": "0 days 00:01:35.442000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 2,
+    "position": 11,
+    "lap_time": "0 days 00:01:26.222000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 3,
+    "position": 11,
+    "lap_time": "0 days 00:01:20.561000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 4,
+    "position": 11,
+    "lap_time": "0 days 00:01:20.937000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 5,
+    "position": 11,
+    "lap_time": "0 days 00:01:20.946000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 6,
+    "position": 10,
+    "lap_time": "0 days 00:01:19.779000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 7,
+    "position": 10,
+    "lap_time": "0 days 00:01:19.013000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 8,
+    "position": 10,
+    "lap_time": "0 days 00:01:18.469000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 9,
+    "position": 10,
+    "lap_time": "0 days 00:01:17.916000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 10,
+    "position": 10,
+    "lap_time": "0 days 00:01:17.790000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 11,
+    "position": 10,
+    "lap_time": "0 days 00:01:18.575000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 12,
+    "position": 10,
+    "lap_time": "0 days 00:01:19.019000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 13,
+    "position": 10,
+    "lap_time": "0 days 00:01:19.232000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 14,
+    "position": 10,
+    "lap_time": "0 days 00:01:18.013000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 15,
+    "position": 9,
+    "lap_time": "0 days 00:01:17.595000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 16,
+    "position": 9,
+    "lap_time": "0 days 00:01:17.569000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 17,
+    "position": 9,
+    "lap_time": "0 days 00:01:17.633000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 18,
+    "position": 9,
+    "lap_time": "0 days 00:01:17.456000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 19,
+    "position": 9,
+    "lap_time": "0 days 00:01:17.419000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 20,
+    "position": 9,
+    "lap_time": "0 days 00:01:17.507000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 21,
+    "position": 9,
+    "lap_time": "0 days 00:01:17.774000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 22,
+    "position": 9,
+    "lap_time": "0 days 00:01:17.432000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 23,
+    "position": 9,
+    "lap_time": "0 days 00:01:18.091000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 24,
+    "position": 9,
+    "lap_time": "0 days 00:01:17.292000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 25,
+    "position": 9,
+    "lap_time": "0 days 00:01:17.319000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 26,
+    "position": 9,
+    "lap_time": "0 days 00:01:17.098000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 27,
+    "position": 9,
+    "lap_time": "0 days 00:01:17.050000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 28,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.981000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 29,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.867000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 30,
+    "position": 8,
+    "lap_time": "0 days 00:01:52.733000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 31,
+    "position": 8,
+    "lap_time": "0 days 00:01:44.736000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 32,
+    "position": 8,
+    "lap_time": "0 days 00:01:20.704000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 33,
+    "position": 8,
+    "lap_time": "0 days 00:01:18.117000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 34,
+    "position": 8,
+    "lap_time": "0 days 00:01:17.469000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 35,
+    "position": 8,
+    "lap_time": "0 days 00:01:17.389000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 36,
+    "position": 9,
+    "lap_time": "0 days 00:01:17.233000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 37,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.922000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 38,
+    "position": 9,
+    "lap_time": "0 days 00:01:18.909000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 39,
+    "position": 8,
+    "lap_time": "0 days 00:01:16.835000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 40,
+    "position": 8,
+    "lap_time": "0 days 00:01:16.585000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 41,
+    "position": 8,
+    "lap_time": "0 days 00:01:16.395000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 42,
+    "position": 8,
+    "lap_time": "0 days 00:01:16.245000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 43,
+    "position": 8,
+    "lap_time": "0 days 00:01:16.219000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 44,
+    "position": 8,
+    "lap_time": "0 days 00:01:17.859000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 45,
+    "position": 8,
+    "lap_time": "0 days 00:01:33.480000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 46,
+    "position": 8,
+    "lap_time": "0 days 00:01:16.888000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 47,
+    "position": 8,
+    "lap_time": "0 days 00:01:18.366000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 48,
+    "position": 8,
+    "lap_time": "0 days 00:01:17.589000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 49,
+    "position": 8,
+    "lap_time": "0 days 00:01:16.686000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 50,
+    "position": 8,
+    "lap_time": "0 days 00:01:16.065000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 51,
+    "position": 8,
+    "lap_time": "0 days 00:01:21.545000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 52,
+    "position": 8,
+    "lap_time": "0 days 00:01:43.810000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 53,
+    "position": 8,
+    "lap_time": "0 days 00:01:21.624000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 54,
+    "position": 8,
+    "lap_time": "0 days 00:01:16.366000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 55,
+    "position": 8,
+    "lap_time": "0 days 00:01:15.863000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 56,
+    "position": 8,
+    "lap_time": "0 days 00:01:15.861000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 57,
+    "position": 8,
+    "lap_time": "0 days 00:01:15.785000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 58,
+    "position": 8,
+    "lap_time": "0 days 00:01:15.983000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 59,
+    "position": 8,
+    "lap_time": "0 days 00:01:15.752000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 60,
+    "position": 8,
+    "lap_time": "0 days 00:01:15.927000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 61,
+    "position": 8,
+    "lap_time": "0 days 00:01:15.895000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 62,
+    "position": 8,
+    "lap_time": "0 days 00:01:16.121000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 63,
+    "position": 8,
+    "lap_time": "0 days 00:01:15.821000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 64,
+    "position": 8,
+    "lap_time": "0 days 00:01:16.853000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 65,
+    "position": 8,
+    "lap_time": "0 days 00:01:18.473000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 66,
+    "position": 8,
+    "lap_time": "0 days 00:01:16.840000"
+  },
+  {
+    "driver": "GAS",
+    "lap": 67,
+    "position": 8,
+    "lap_time": "0 days 00:01:15.390000"
+  },
+  {
+    "driver": "PER",
+    "lap": 1,
+    "position": 17,
+    "lap_time": "0 days 00:01:38.381000"
+  },
+  {
+    "driver": "PER",
+    "lap": 2,
+    "position": 21,
+    "lap_time": "0 days 00:01:45.019000"
+  },
+  {
+    "driver": "PER",
+    "lap": 3,
+    "position": 20,
+    "lap_time": "0 days 00:01:27.118000"
+  },
+  {
+    "driver": "PER",
+    "lap": 4,
+    "position": 20,
+    "lap_time": "0 days 00:01:21.608000"
+  },
+  {
+    "driver": "PER",
+    "lap": 5,
+    "position": 20,
+    "lap_time": "0 days 00:01:20.101000"
+  },
+  {
+    "driver": "PER",
+    "lap": 6,
+    "position": 20,
+    "lap_time": "0 days 00:01:19.057000"
+  },
+  {
+    "driver": "PER",
+    "lap": 7,
+    "position": 20,
+    "lap_time": "0 days 00:01:18.721000"
+  },
+  {
+    "driver": "PER",
+    "lap": 8,
+    "position": 20,
+    "lap_time": "0 days 00:01:18.712000"
+  },
+  {
+    "driver": "PER",
+    "lap": 9,
+    "position": 20,
+    "lap_time": "0 days 00:01:19.086000"
+  },
+  {
+    "driver": "PER",
+    "lap": 10,
+    "position": 20,
+    "lap_time": "0 days 00:01:18.497000"
+  },
+  {
+    "driver": "PER",
+    "lap": 11,
+    "position": 20,
+    "lap_time": "0 days 00:01:18.563000"
+  },
+  {
+    "driver": "PER",
+    "lap": 12,
+    "position": 18,
+    "lap_time": "0 days 00:01:18.687000"
+  },
+  {
+    "driver": "PER",
+    "lap": 13,
+    "position": 17,
+    "lap_time": "0 days 00:01:19.271000"
+  },
+  {
+    "driver": "PER",
+    "lap": 14,
+    "position": 17,
+    "lap_time": "0 days 00:01:19.206000"
+  },
+  {
+    "driver": "PER",
+    "lap": 15,
+    "position": 18,
+    "lap_time": "0 days 00:01:36.181000"
+  },
+  {
+    "driver": "PER",
+    "lap": 16,
+    "position": 18,
+    "lap_time": "0 days 00:01:24.198000"
+  },
+  {
+    "driver": "PER",
+    "lap": 17,
+    "position": 18,
+    "lap_time": "0 days 00:01:19.807000"
+  },
+  {
+    "driver": "PER",
+    "lap": 18,
+    "position": 18,
+    "lap_time": "0 days 00:01:19.122000"
+  },
+  {
+    "driver": "PER",
+    "lap": 19,
+    "position": 18,
+    "lap_time": "0 days 00:01:18.590000"
+  },
+  {
+    "driver": "PER",
+    "lap": 20,
+    "position": 18,
+    "lap_time": "0 days 00:01:18.568000"
+  },
+  {
+    "driver": "PER",
+    "lap": 21,
+    "position": 18,
+    "lap_time": "0 days 00:01:19.388000"
+  },
+  {
+    "driver": "PER",
+    "lap": 22,
+    "position": 18,
+    "lap_time": "0 days 00:01:17.960000"
+  },
+  {
+    "driver": "PER",
+    "lap": 23,
+    "position": 18,
+    "lap_time": "0 days 00:01:17.936000"
+  },
+  {
+    "driver": "PER",
+    "lap": 24,
+    "position": 18,
+    "lap_time": "0 days 00:01:18.212000"
+  },
+  {
+    "driver": "PER",
+    "lap": 25,
+    "position": 17,
+    "lap_time": "0 days 00:01:18.463000"
+  },
+  {
+    "driver": "PER",
+    "lap": 26,
+    "position": 17,
+    "lap_time": "0 days 00:01:18.104000"
+  },
+  {
+    "driver": "PER",
+    "lap": 27,
+    "position": 17,
+    "lap_time": "0 days 00:01:18.478000"
+  },
+  {
+    "driver": "PER",
+    "lap": 28,
+    "position": 17,
+    "lap_time": "0 days 00:01:17.987000"
+  },
+  {
+    "driver": "PER",
+    "lap": 29,
+    "position": 17,
+    "lap_time": "0 days 00:01:52.109000"
+  },
+  {
+    "driver": "PER",
+    "lap": 30,
+    "position": 16,
+    "lap_time": "0 days 00:01:48.011000"
+  },
+  {
+    "driver": "PER",
+    "lap": 31,
+    "position": 16,
+    "lap_time": "0 days 00:01:23.416000"
+  },
+  {
+    "driver": "PER",
+    "lap": 32,
+    "position": 16,
+    "lap_time": "0 days 00:01:19.248000"
+  },
+  {
+    "driver": "PER",
+    "lap": 33,
+    "position": 16,
+    "lap_time": "0 days 00:01:21.253000"
+  },
+  {
+    "driver": "PER",
+    "lap": 34,
+    "position": 16,
+    "lap_time": "0 days 00:01:18.112000"
+  },
+  {
+    "driver": "PER",
+    "lap": 35,
+    "position": 16,
+    "lap_time": "0 days 00:01:17.120000"
+  },
+  {
+    "driver": "PER",
+    "lap": 36,
+    "position": 16,
+    "lap_time": "0 days 00:01:17.398000"
+  },
+  {
+    "driver": "PER",
+    "lap": 37,
+    "position": 16,
+    "lap_time": "0 days 00:01:16.915000"
+  },
+  {
+    "driver": "PER",
+    "lap": 38,
+    "position": 15,
+    "lap_time": "0 days 00:01:17.423000"
+  },
+  {
+    "driver": "PER",
+    "lap": 39,
+    "position": 15,
+    "lap_time": "0 days 00:01:20.864000"
+  },
+  {
+    "driver": "PER",
+    "lap": 40,
+    "position": 14,
+    "lap_time": "NaT"
+  },
+  {
+    "driver": "ANT",
+    "lap": 1,
+    "position": 2,
+    "lap_time": "0 days 00:01:27.340000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 2,
+    "position": 1,
+    "lap_time": "0 days 00:01:21.447000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 3,
+    "position": 1,
+    "lap_time": "0 days 00:01:18.974000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 4,
+    "position": 1,
+    "lap_time": "0 days 00:01:17.974000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 5,
+    "position": 1,
+    "lap_time": "0 days 00:01:17.058000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 6,
+    "position": 2,
+    "lap_time": "0 days 00:01:17.710000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 7,
+    "position": 2,
+    "lap_time": "0 days 00:01:16.873000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 8,
+    "position": 2,
+    "lap_time": "0 days 00:01:16.047000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 9,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.848000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 10,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.740000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 11,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.630000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 12,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.916000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 13,
+    "position": 2,
+    "lap_time": "0 days 00:01:17.833000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 14,
+    "position": 2,
+    "lap_time": "0 days 00:01:16.126000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 15,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.635000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 16,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.411000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 17,
+    "position": 2,
+    "lap_time": "0 days 00:01:16.531000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 18,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.715000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 19,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.587000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 20,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.559000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 21,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.439000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 22,
+    "position": 1,
+    "lap_time": "0 days 00:01:16.182000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 23,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.413000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 24,
+    "position": 1,
+    "lap_time": "0 days 00:01:16.465000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 25,
+    "position": 2,
+    "lap_time": "0 days 00:01:18.543000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 26,
+    "position": 2,
+    "lap_time": "0 days 00:01:16.480000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 27,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.971000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 28,
+    "position": 2,
+    "lap_time": "0 days 00:01:16.427000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 29,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.752000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 30,
+    "position": 1,
+    "lap_time": "0 days 00:01:16.361000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 31,
+    "position": 1,
+    "lap_time": "0 days 00:01:59.239000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 32,
+    "position": 1,
+    "lap_time": "0 days 00:01:41.101000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 33,
+    "position": 1,
+    "lap_time": "0 days 00:01:19.265000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 34,
+    "position": 1,
+    "lap_time": "0 days 00:01:16.290000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 35,
+    "position": 1,
+    "lap_time": "0 days 00:01:16.101000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 36,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.708000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 37,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.466000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 38,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.235000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 39,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.290000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 40,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.871000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 41,
+    "position": 1,
+    "lap_time": "0 days 00:01:17.905000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 42,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.244000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 43,
+    "position": 1,
+    "lap_time": "0 days 00:01:14.814000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 44,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.179000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 45,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.276000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 46,
+    "position": 1,
+    "lap_time": "0 days 00:01:33.385000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 47,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.877000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 48,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.019000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 49,
+    "position": 1,
+    "lap_time": "0 days 00:01:14.935000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 50,
+    "position": 1,
+    "lap_time": "0 days 00:01:14.770000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 51,
+    "position": 1,
+    "lap_time": "0 days 00:01:14.604000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 52,
+    "position": 1,
+    "lap_time": "0 days 00:01:14.366000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 53,
+    "position": 1,
+    "lap_time": "0 days 00:01:46.356000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 54,
+    "position": 1,
+    "lap_time": "0 days 00:01:23.636000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 55,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.387000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 56,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.009000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 57,
+    "position": 1,
+    "lap_time": "0 days 00:01:14.909000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 58,
+    "position": 1,
+    "lap_time": "0 days 00:01:14.701000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 59,
+    "position": 1,
+    "lap_time": "0 days 00:01:14.790000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 60,
+    "position": 1,
+    "lap_time": "0 days 00:01:14.445000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 61,
+    "position": 1,
+    "lap_time": "0 days 00:01:14.340000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 62,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.413000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 63,
+    "position": 1,
+    "lap_time": "0 days 00:01:14.726000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 64,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.119000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 65,
+    "position": 1,
+    "lap_time": "0 days 00:01:14.769000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 66,
+    "position": 1,
+    "lap_time": "0 days 00:01:14.412000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 67,
+    "position": 1,
+    "lap_time": "0 days 00:01:14.609000"
+  },
+  {
+    "driver": "ANT",
+    "lap": 68,
+    "position": 1,
+    "lap_time": "0 days 00:01:14.210000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 1,
+    "position": 14,
+    "lap_time": "0 days 00:01:36.126000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 2,
+    "position": 10,
+    "lap_time": "0 days 00:01:23.708000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 3,
+    "position": 10,
+    "lap_time": "0 days 00:01:21.584000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 4,
+    "position": 10,
+    "lap_time": "0 days 00:01:21.632000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 5,
+    "position": 10,
+    "lap_time": "0 days 00:01:20.381000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 6,
+    "position": 11,
+    "lap_time": "0 days 00:01:20.942000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 7,
+    "position": 11,
+    "lap_time": "0 days 00:01:19.951000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 8,
+    "position": 13,
+    "lap_time": "0 days 00:01:20.619000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 9,
+    "position": 14,
+    "lap_time": "0 days 00:01:19.708000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 10,
+    "position": 14,
+    "lap_time": "0 days 00:01:19.635000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 11,
+    "position": 14,
+    "lap_time": "0 days 00:01:19.737000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 12,
+    "position": 12,
+    "lap_time": "0 days 00:01:20.134000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 13,
+    "position": 12,
+    "lap_time": "0 days 00:01:20.602000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 14,
+    "position": 12,
+    "lap_time": "0 days 00:01:19.699000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 15,
+    "position": 12,
+    "lap_time": "0 days 00:01:20.224000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 16,
+    "position": 12,
+    "lap_time": "0 days 00:01:20.409000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 17,
+    "position": 13,
+    "lap_time": "0 days 00:01:20.790000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 18,
+    "position": 14,
+    "lap_time": "0 days 00:01:20.341000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 19,
+    "position": 14,
+    "lap_time": "0 days 00:01:21.994000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 20,
+    "position": 15,
+    "lap_time": "0 days 00:01:37.254000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 21,
+    "position": 17,
+    "lap_time": "0 days 00:01:24.220000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 22,
+    "position": 17,
+    "lap_time": "0 days 00:01:20.426000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 23,
+    "position": 17,
+    "lap_time": "0 days 00:01:20.864000"
+  },
+  {
+    "driver": "ALO",
+    "lap": 24,
+    "position": 17,
+    "lap_time": "NaT"
+  },
+  {
+    "driver": "LEC",
+    "lap": 1,
+    "position": 6,
+    "lap_time": "0 days 00:01:30.453000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 2,
+    "position": 5,
+    "lap_time": "0 days 00:01:20.351000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 3,
+    "position": 5,
+    "lap_time": "0 days 00:01:19.524000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 4,
+    "position": 5,
+    "lap_time": "0 days 00:01:18.636000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 5,
+    "position": 5,
+    "lap_time": "0 days 00:01:17.808000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 6,
+    "position": 5,
+    "lap_time": "0 days 00:01:17.344000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 7,
+    "position": 5,
+    "lap_time": "0 days 00:01:17.190000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 8,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.639000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 9,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.479000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 10,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.469000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 11,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.227000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 12,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.218000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 13,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.829000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 14,
+    "position": 5,
+    "lap_time": "0 days 00:01:20.202000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 15,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.757000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 16,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.583000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 17,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.553000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 18,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.585000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 19,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.350000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 20,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.280000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 21,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.264000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 22,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.091000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 23,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.279000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 24,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.096000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 25,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.246000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 26,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.279000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 27,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.090000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 28,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.461000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 29,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.296000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 30,
+    "position": 4,
+    "lap_time": "0 days 00:01:20.088000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 31,
+    "position": 5,
+    "lap_time": "0 days 00:02:05.485000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 32,
+    "position": 5,
+    "lap_time": "0 days 00:01:35.420000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 33,
+    "position": 5,
+    "lap_time": "0 days 00:01:17.619000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 34,
+    "position": 5,
+    "lap_time": "0 days 00:01:17.053000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 35,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.251000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 36,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.189000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 37,
+    "position": 5,
+    "lap_time": "0 days 00:01:15.297000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 38,
+    "position": 5,
+    "lap_time": "0 days 00:01:15.364000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 39,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.811000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 40,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.608000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 41,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.612000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 42,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.662000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 43,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.520000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 44,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.369000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 45,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.380000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 46,
+    "position": 4,
+    "lap_time": "0 days 00:01:31.795000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 47,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.360000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 48,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.603000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 49,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.698000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 50,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.433000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 51,
+    "position": 4,
+    "lap_time": "0 days 00:01:17.120000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 52,
+    "position": 4,
+    "lap_time": "0 days 00:01:23.237000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 53,
+    "position": 4,
+    "lap_time": "0 days 00:01:47.267000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 54,
+    "position": 4,
+    "lap_time": "0 days 00:01:17.917000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 55,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.609000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 56,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.972000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 57,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.875000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 58,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.970000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 59,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.981000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 60,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.550000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 61,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.397000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 62,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.574000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 63,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.917000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 64,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.651000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 65,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.472000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 66,
+    "position": 4,
+    "lap_time": "0 days 00:01:17.210000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 67,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.468000"
+  },
+  {
+    "driver": "LEC",
+    "lap": 68,
+    "position": 4,
+    "lap_time": "0 days 00:01:17.526000"
+  },
+  {
+    "driver": "STR",
+    "lap": 1,
+    "position": 20,
+    "lap_time": "0 days 00:01:41.845000"
+  },
+  {
+    "driver": "STR",
+    "lap": 2,
+    "position": 16,
+    "lap_time": "0 days 00:01:25.078000"
+  },
+  {
+    "driver": "STR",
+    "lap": 3,
+    "position": 15,
+    "lap_time": "0 days 00:01:24.513000"
+  },
+  {
+    "driver": "STR",
+    "lap": 4,
+    "position": 16,
+    "lap_time": "0 days 00:01:22.518000"
+  },
+  {
+    "driver": "STR",
+    "lap": 5,
+    "position": 16,
+    "lap_time": "0 days 00:01:21.863000"
+  },
+  {
+    "driver": "STR",
+    "lap": 6,
+    "position": 16,
+    "lap_time": "0 days 00:01:20.837000"
+  },
+  {
+    "driver": "STR",
+    "lap": 7,
+    "position": 16,
+    "lap_time": "0 days 00:01:20.901000"
+  },
+  {
+    "driver": "STR",
+    "lap": 8,
+    "position": 17,
+    "lap_time": "0 days 00:01:23.593000"
+  },
+  {
+    "driver": "STR",
+    "lap": 9,
+    "position": 18,
+    "lap_time": "0 days 00:01:20.904000"
+  },
+  {
+    "driver": "STR",
+    "lap": 10,
+    "position": 18,
+    "lap_time": "0 days 00:01:20.266000"
+  },
+  {
+    "driver": "STR",
+    "lap": 11,
+    "position": 19,
+    "lap_time": "0 days 00:01:20.574000"
+  },
+  {
+    "driver": "STR",
+    "lap": 12,
+    "position": 17,
+    "lap_time": "0 days 00:01:20.133000"
+  },
+  {
+    "driver": "STR",
+    "lap": 13,
+    "position": 18,
+    "lap_time": "0 days 00:01:20.526000"
+  },
+  {
+    "driver": "STR",
+    "lap": 14,
+    "position": 19,
+    "lap_time": "0 days 00:01:36.211000"
+  },
+  {
+    "driver": "STR",
+    "lap": 15,
+    "position": 19,
+    "lap_time": "0 days 00:01:25.811000"
+  },
+  {
+    "driver": "STR",
+    "lap": 16,
+    "position": 19,
+    "lap_time": "0 days 00:01:22.036000"
+  },
+  {
+    "driver": "STR",
+    "lap": 17,
+    "position": 19,
+    "lap_time": "0 days 00:01:21.135000"
+  },
+  {
+    "driver": "STR",
+    "lap": 18,
+    "position": 19,
+    "lap_time": "0 days 00:01:19.680000"
+  },
+  {
+    "driver": "STR",
+    "lap": 19,
+    "position": 19,
+    "lap_time": "0 days 00:01:20.036000"
+  },
+  {
+    "driver": "STR",
+    "lap": 20,
+    "position": 19,
+    "lap_time": "0 days 00:01:23.042000"
+  },
+  {
+    "driver": "STR",
+    "lap": 21,
+    "position": 19,
+    "lap_time": "0 days 00:01:19.862000"
+  },
+  {
+    "driver": "STR",
+    "lap": 22,
+    "position": 19,
+    "lap_time": "0 days 00:01:21.253000"
+  },
+  {
+    "driver": "STR",
+    "lap": 23,
+    "position": 19,
+    "lap_time": "0 days 00:01:19.122000"
+  },
+  {
+    "driver": "STR",
+    "lap": 24,
+    "position": 19,
+    "lap_time": "0 days 00:01:19.142000"
+  },
+  {
+    "driver": "STR",
+    "lap": 25,
+    "position": 18,
+    "lap_time": "0 days 00:01:19.076000"
+  },
+  {
+    "driver": "STR",
+    "lap": 26,
+    "position": 18,
+    "lap_time": "0 days 00:01:20.571000"
+  },
+  {
+    "driver": "STR",
+    "lap": 27,
+    "position": 18,
+    "lap_time": "0 days 00:01:19.395000"
+  },
+  {
+    "driver": "STR",
+    "lap": 28,
+    "position": 18,
+    "lap_time": "0 days 00:01:22.859000"
+  },
+  {
+    "driver": "STR",
+    "lap": 29,
+    "position": 18,
+    "lap_time": "0 days 00:01:42.893000"
+  },
+  {
+    "driver": "STR",
+    "lap": 30,
+    "position": 17,
+    "lap_time": "0 days 00:01:44.767000"
+  },
+  {
+    "driver": "STR",
+    "lap": 31,
+    "position": 17,
+    "lap_time": "0 days 00:01:22.230000"
+  },
+  {
+    "driver": "STR",
+    "lap": 32,
+    "position": 17,
+    "lap_time": "0 days 00:01:21.397000"
+  },
+  {
+    "driver": "STR",
+    "lap": 33,
+    "position": 17,
+    "lap_time": "0 days 00:01:20.465000"
+  },
+  {
+    "driver": "STR",
+    "lap": 34,
+    "position": 17,
+    "lap_time": "0 days 00:01:23.956000"
+  },
+  {
+    "driver": "STR",
+    "lap": 35,
+    "position": 17,
+    "lap_time": "0 days 00:01:19.902000"
+  },
+  {
+    "driver": "STR",
+    "lap": 36,
+    "position": 17,
+    "lap_time": "0 days 00:01:20.547000"
+  },
+  {
+    "driver": "STR",
+    "lap": 37,
+    "position": 17,
+    "lap_time": "0 days 00:01:19.966000"
+  },
+  {
+    "driver": "STR",
+    "lap": 38,
+    "position": 17,
+    "lap_time": "0 days 00:01:19.250000"
+  },
+  {
+    "driver": "STR",
+    "lap": 39,
+    "position": 16,
+    "lap_time": "0 days 00:01:18.721000"
+  },
+  {
+    "driver": "STR",
+    "lap": 40,
+    "position": 16,
+    "lap_time": "0 days 00:01:20.294000"
+  },
+  {
+    "driver": "STR",
+    "lap": 41,
+    "position": 15,
+    "lap_time": "0 days 00:01:18.926000"
+  },
+  {
+    "driver": "STR",
+    "lap": 42,
+    "position": 15,
+    "lap_time": "0 days 00:01:21.728000"
+  },
+  {
+    "driver": "STR",
+    "lap": 43,
+    "position": 15,
+    "lap_time": "0 days 00:01:30.971000"
+  },
+  {
+    "driver": "STR",
+    "lap": 44,
+    "position": 15,
+    "lap_time": "0 days 00:01:22.845000"
+  },
+  {
+    "driver": "STR",
+    "lap": 45,
+    "position": 15,
+    "lap_time": "0 days 00:01:20.912000"
+  },
+  {
+    "driver": "STR",
+    "lap": 46,
+    "position": 15,
+    "lap_time": "0 days 00:01:20.342000"
+  },
+  {
+    "driver": "STR",
+    "lap": 47,
+    "position": 15,
+    "lap_time": "0 days 00:01:21.287000"
+  },
+  {
+    "driver": "STR",
+    "lap": 48,
+    "position": 15,
+    "lap_time": "0 days 00:01:20.532000"
+  },
+  {
+    "driver": "STR",
+    "lap": 49,
+    "position": 15,
+    "lap_time": "0 days 00:01:36.887000"
+  },
+  {
+    "driver": "STR",
+    "lap": 50,
+    "position": 15,
+    "lap_time": "0 days 00:01:45.680000"
+  },
+  {
+    "driver": "STR",
+    "lap": 51,
+    "position": 15,
+    "lap_time": "0 days 00:01:22.024000"
+  },
+  {
+    "driver": "STR",
+    "lap": 52,
+    "position": 15,
+    "lap_time": "0 days 00:01:20.845000"
+  },
+  {
+    "driver": "STR",
+    "lap": 53,
+    "position": 15,
+    "lap_time": "0 days 00:01:19.609000"
+  },
+  {
+    "driver": "STR",
+    "lap": 54,
+    "position": 15,
+    "lap_time": "0 days 00:01:19.160000"
+  },
+  {
+    "driver": "STR",
+    "lap": 55,
+    "position": 15,
+    "lap_time": "0 days 00:01:20.146000"
+  },
+  {
+    "driver": "STR",
+    "lap": 56,
+    "position": 15,
+    "lap_time": "0 days 00:01:22.541000"
+  },
+  {
+    "driver": "STR",
+    "lap": 57,
+    "position": 15,
+    "lap_time": "0 days 00:01:20.797000"
+  },
+  {
+    "driver": "STR",
+    "lap": 58,
+    "position": 15,
+    "lap_time": "0 days 00:01:19.136000"
+  },
+  {
+    "driver": "STR",
+    "lap": 59,
+    "position": 15,
+    "lap_time": "0 days 00:01:18.877000"
+  },
+  {
+    "driver": "STR",
+    "lap": 60,
+    "position": 15,
+    "lap_time": "0 days 00:01:19.412000"
+  },
+  {
+    "driver": "STR",
+    "lap": 61,
+    "position": 15,
+    "lap_time": "0 days 00:01:19.012000"
+  },
+  {
+    "driver": "STR",
+    "lap": 62,
+    "position": 15,
+    "lap_time": "0 days 00:01:19.435000"
+  },
+  {
+    "driver": "STR",
+    "lap": 63,
+    "position": 15,
+    "lap_time": "0 days 00:01:19.249000"
+  },
+  {
+    "driver": "STR",
+    "lap": 64,
+    "position": 15,
+    "lap_time": "0 days 00:01:26.632000"
+  },
+  {
+    "driver": "ALB",
+    "lap": 1,
+    "position": 19,
+    "lap_time": "0 days 00:01:39.163000"
+  },
+  {
+    "driver": "ALB",
+    "lap": 2,
+    "position": 14,
+    "lap_time": "0 days 00:01:25.514000"
+  },
+  {
+    "driver": "ALB",
+    "lap": 3,
+    "position": 13,
+    "lap_time": "0 days 00:01:22.804000"
+  },
+  {
+    "driver": "ALB",
+    "lap": 4,
+    "position": 13,
+    "lap_time": "0 days 00:01:20.367000"
+  },
+  {
+    "driver": "ALB",
+    "lap": 5,
+    "position": 13,
+    "lap_time": "0 days 00:01:19.059000"
+  },
+  {
+    "driver": "ALB",
+    "lap": 6,
+    "position": 12,
+    "lap_time": "0 days 00:01:19.533000"
+  },
+  {
+    "driver": "ALB",
+    "lap": 7,
+    "position": 12,
+    "lap_time": "0 days 00:01:18.638000"
+  },
+  {
+    "driver": "ALB",
+    "lap": 8,
+    "position": 12,
+    "lap_time": "0 days 00:01:19.217000"
+  },
+  {
+    "driver": "ALB",
+    "lap": 9,
+    "position": 12,
+    "lap_time": "0 days 00:01:17.641000"
+  },
+  {
+    "driver": "ALB",
+    "lap": 10,
+    "position": 12,
+    "lap_time": "0 days 00:01:17.496000"
+  },
+  {
+    "driver": "ALB",
+    "lap": 11,
+    "position": 12,
+    "lap_time": "0 days 00:01:17.221000"
+  },
+  {
+    "driver": "ALB",
+    "lap": 12,
+    "position": null,
+    "lap_time": "NaT"
+  },
+  {
+    "driver": "HUL",
+    "lap": 1,
+    "position": 10,
+    "lap_time": "0 days 00:01:33.863000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 2,
+    "position": 18,
+    "lap_time": "0 days 00:01:43.067000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 3,
+    "position": 17,
+    "lap_time": "0 days 00:01:25.251000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 4,
+    "position": 17,
+    "lap_time": "0 days 00:01:21.051000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 5,
+    "position": 17,
+    "lap_time": "0 days 00:01:19.925000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 6,
+    "position": 18,
+    "lap_time": "0 days 00:01:21.876000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 7,
+    "position": 18,
+    "lap_time": "0 days 00:01:18.523000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 8,
+    "position": 18,
+    "lap_time": "0 days 00:01:18.096000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 9,
+    "position": 17,
+    "lap_time": "0 days 00:01:19.186000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 10,
+    "position": 17,
+    "lap_time": "0 days 00:01:18.341000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 11,
+    "position": 17,
+    "lap_time": "0 days 00:01:18.001000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 12,
+    "position": 15,
+    "lap_time": "0 days 00:01:17.988000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 13,
+    "position": 15,
+    "lap_time": "0 days 00:01:18.209000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 14,
+    "position": 15,
+    "lap_time": "0 days 00:01:17.676000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 15,
+    "position": 15,
+    "lap_time": "0 days 00:01:17.389000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 16,
+    "position": 13,
+    "lap_time": "0 days 00:01:19.039000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 17,
+    "position": 12,
+    "lap_time": "0 days 00:01:17.698000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 18,
+    "position": 12,
+    "lap_time": "0 days 00:01:17.496000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 19,
+    "position": 12,
+    "lap_time": "0 days 00:01:17.126000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 20,
+    "position": 14,
+    "lap_time": "0 days 00:01:40.437000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 21,
+    "position": 14,
+    "lap_time": "0 days 00:01:22.641000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 22,
+    "position": 14,
+    "lap_time": "0 days 00:01:18.264000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 23,
+    "position": 14,
+    "lap_time": "0 days 00:01:17.726000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 24,
+    "position": 14,
+    "lap_time": "0 days 00:01:17.589000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 25,
+    "position": 14,
+    "lap_time": "0 days 00:01:17.452000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 26,
+    "position": 14,
+    "lap_time": "0 days 00:01:17.472000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 27,
+    "position": 14,
+    "lap_time": "0 days 00:01:17.730000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 28,
+    "position": 14,
+    "lap_time": "0 days 00:01:17.633000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 29,
+    "position": 14,
+    "lap_time": "0 days 00:01:29.696000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 30,
+    "position": 13,
+    "lap_time": "0 days 00:01:44.082000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 31,
+    "position": 13,
+    "lap_time": "0 days 00:01:33.293000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 32,
+    "position": 13,
+    "lap_time": "0 days 00:01:18.388000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 33,
+    "position": 13,
+    "lap_time": "0 days 00:01:17.902000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 34,
+    "position": 13,
+    "lap_time": "0 days 00:01:17.032000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 35,
+    "position": 13,
+    "lap_time": "0 days 00:01:17.051000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 36,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.838000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 37,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.578000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 38,
+    "position": 13,
+    "lap_time": "0 days 00:01:17.028000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 39,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.689000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 40,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.650000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 41,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.837000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 42,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.798000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 43,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.851000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 44,
+    "position": 12,
+    "lap_time": "0 days 00:01:22.025000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 45,
+    "position": 12,
+    "lap_time": "0 days 00:01:27.249000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 46,
+    "position": 12,
+    "lap_time": "0 days 00:01:17.069000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 47,
+    "position": 12,
+    "lap_time": "0 days 00:01:17.101000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 48,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.570000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 49,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.624000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 50,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.284000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 51,
+    "position": 11,
+    "lap_time": "0 days 00:01:34.240000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 52,
+    "position": 11,
+    "lap_time": "0 days 00:01:35.836000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 53,
+    "position": 11,
+    "lap_time": "0 days 00:01:17.497000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 54,
+    "position": 11,
+    "lap_time": "0 days 00:01:17.079000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 55,
+    "position": 11,
+    "lap_time": "0 days 00:01:16.458000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 56,
+    "position": 11,
+    "lap_time": "0 days 00:01:16.510000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 57,
+    "position": 11,
+    "lap_time": "0 days 00:01:16.275000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 58,
+    "position": 11,
+    "lap_time": "0 days 00:01:17.057000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 59,
+    "position": 11,
+    "lap_time": "0 days 00:01:16.329000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 60,
+    "position": 11,
+    "lap_time": "0 days 00:01:25.706000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 61,
+    "position": 11,
+    "lap_time": "0 days 00:01:16.885000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 62,
+    "position": 11,
+    "lap_time": "0 days 00:01:18.443000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 63,
+    "position": 11,
+    "lap_time": "0 days 00:01:17.020000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 64,
+    "position": 12,
+    "lap_time": "0 days 00:01:17.186000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 65,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.453000"
+  },
+  {
+    "driver": "HUL",
+    "lap": 66,
+    "position": 12,
+    "lap_time": "0 days 00:01:19.586000"
+  },
+  {
+    "driver": "VER",
+    "lap": 1,
+    "position": 5,
+    "lap_time": "0 days 00:01:29.924000"
+  },
+  {
+    "driver": "VER",
+    "lap": 2,
+    "position": 4,
+    "lap_time": "0 days 00:01:20.276000"
+  },
+  {
+    "driver": "VER",
+    "lap": 3,
+    "position": 4,
+    "lap_time": "0 days 00:01:19.617000"
+  },
+  {
+    "driver": "VER",
+    "lap": 4,
+    "position": 4,
+    "lap_time": "0 days 00:01:17.834000"
+  },
+  {
+    "driver": "VER",
+    "lap": 5,
+    "position": 4,
+    "lap_time": "0 days 00:01:17.221000"
+  },
+  {
+    "driver": "VER",
+    "lap": 6,
+    "position": 4,
+    "lap_time": "0 days 00:01:17.206000"
+  },
+  {
+    "driver": "VER",
+    "lap": 7,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.674000"
+  },
+  {
+    "driver": "VER",
+    "lap": 8,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.576000"
+  },
+  {
+    "driver": "VER",
+    "lap": 9,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.804000"
+  },
+  {
+    "driver": "VER",
+    "lap": 10,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.459000"
+  },
+  {
+    "driver": "VER",
+    "lap": 11,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.497000"
+  },
+  {
+    "driver": "VER",
+    "lap": 12,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.352000"
+  },
+  {
+    "driver": "VER",
+    "lap": 13,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.532000"
+  },
+  {
+    "driver": "VER",
+    "lap": 14,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.372000"
+  },
+  {
+    "driver": "VER",
+    "lap": 15,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.174000"
+  },
+  {
+    "driver": "VER",
+    "lap": 16,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.132000"
+  },
+  {
+    "driver": "VER",
+    "lap": 17,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.088000"
+  },
+  {
+    "driver": "VER",
+    "lap": 18,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.006000"
+  },
+  {
+    "driver": "VER",
+    "lap": 19,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.203000"
+  },
+  {
+    "driver": "VER",
+    "lap": 20,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.180000"
+  },
+  {
+    "driver": "VER",
+    "lap": 21,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.744000"
+  },
+  {
+    "driver": "VER",
+    "lap": 22,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.837000"
+  },
+  {
+    "driver": "VER",
+    "lap": 23,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.262000"
+  },
+  {
+    "driver": "VER",
+    "lap": 24,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.871000"
+  },
+  {
+    "driver": "VER",
+    "lap": 25,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.423000"
+  },
+  {
+    "driver": "VER",
+    "lap": 26,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.335000"
+  },
+  {
+    "driver": "VER",
+    "lap": 27,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.262000"
+  },
+  {
+    "driver": "VER",
+    "lap": 28,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.101000"
+  },
+  {
+    "driver": "VER",
+    "lap": 29,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.255000"
+  },
+  {
+    "driver": "VER",
+    "lap": 30,
+    "position": 2,
+    "lap_time": "0 days 00:01:16.010000"
+  },
+  {
+    "driver": "VER",
+    "lap": 31,
+    "position": 2,
+    "lap_time": "0 days 00:01:59.102000"
+  },
+  {
+    "driver": "VER",
+    "lap": 32,
+    "position": 2,
+    "lap_time": "0 days 00:01:40.342000"
+  },
+  {
+    "driver": "VER",
+    "lap": 33,
+    "position": 2,
+    "lap_time": "0 days 00:01:18.320000"
+  },
+  {
+    "driver": "VER",
+    "lap": 34,
+    "position": 2,
+    "lap_time": "0 days 00:01:17.060000"
+  },
+  {
+    "driver": "VER",
+    "lap": 35,
+    "position": 2,
+    "lap_time": "0 days 00:01:16.430000"
+  },
+  {
+    "driver": "VER",
+    "lap": 36,
+    "position": 2,
+    "lap_time": "0 days 00:01:16.570000"
+  },
+  {
+    "driver": "VER",
+    "lap": 37,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.535000"
+  },
+  {
+    "driver": "VER",
+    "lap": 38,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.690000"
+  },
+  {
+    "driver": "VER",
+    "lap": 39,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.635000"
+  },
+  {
+    "driver": "VER",
+    "lap": 40,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.596000"
+  },
+  {
+    "driver": "VER",
+    "lap": 41,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.618000"
+  },
+  {
+    "driver": "VER",
+    "lap": 42,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.415000"
+  },
+  {
+    "driver": "VER",
+    "lap": 43,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.387000"
+  },
+  {
+    "driver": "VER",
+    "lap": 44,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.505000"
+  },
+  {
+    "driver": "VER",
+    "lap": 45,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.222000"
+  },
+  {
+    "driver": "VER",
+    "lap": 46,
+    "position": 2,
+    "lap_time": "0 days 00:01:32.344000"
+  },
+  {
+    "driver": "VER",
+    "lap": 47,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.476000"
+  },
+  {
+    "driver": "VER",
+    "lap": 48,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.452000"
+  },
+  {
+    "driver": "VER",
+    "lap": 49,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.535000"
+  },
+  {
+    "driver": "VER",
+    "lap": 50,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.021000"
+  },
+  {
+    "driver": "VER",
+    "lap": 51,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.494000"
+  },
+  {
+    "driver": "VER",
+    "lap": 52,
+    "position": 2,
+    "lap_time": "0 days 00:01:18.606000"
+  },
+  {
+    "driver": "VER",
+    "lap": 53,
+    "position": 2,
+    "lap_time": "0 days 00:01:44.334000"
+  },
+  {
+    "driver": "VER",
+    "lap": 54,
+    "position": 2,
+    "lap_time": "0 days 00:01:21.504000"
+  },
+  {
+    "driver": "VER",
+    "lap": 55,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.453000"
+  },
+  {
+    "driver": "VER",
+    "lap": 56,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.559000"
+  },
+  {
+    "driver": "VER",
+    "lap": 57,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.950000"
+  },
+  {
+    "driver": "VER",
+    "lap": 58,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.336000"
+  },
+  {
+    "driver": "VER",
+    "lap": 59,
+    "position": 2,
+    "lap_time": "0 days 00:01:14.791000"
+  },
+  {
+    "driver": "VER",
+    "lap": 60,
+    "position": 2,
+    "lap_time": "0 days 00:01:14.854000"
+  },
+  {
+    "driver": "VER",
+    "lap": 61,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.097000"
+  },
+  {
+    "driver": "VER",
+    "lap": 62,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.563000"
+  },
+  {
+    "driver": "VER",
+    "lap": 63,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.153000"
+  },
+  {
+    "driver": "VER",
+    "lap": 64,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.236000"
+  },
+  {
+    "driver": "VER",
+    "lap": 65,
+    "position": 3,
+    "lap_time": "0 days 00:01:14.423000"
+  },
+  {
+    "driver": "VER",
+    "lap": 66,
+    "position": 3,
+    "lap_time": "0 days 00:01:14.707000"
+  },
+  {
+    "driver": "VER",
+    "lap": 67,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.094000"
+  },
+  {
+    "driver": "VER",
+    "lap": 68,
+    "position": 3,
+    "lap_time": "0 days 00:01:14.398000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 1,
+    "position": 9,
+    "lap_time": "0 days 00:01:33.222000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 2,
+    "position": 8,
+    "lap_time": "0 days 00:01:22.682000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 3,
+    "position": 8,
+    "lap_time": "0 days 00:01:21.320000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 4,
+    "position": 8,
+    "lap_time": "0 days 00:01:20.125000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 5,
+    "position": 8,
+    "lap_time": "0 days 00:01:19.498000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 6,
+    "position": 8,
+    "lap_time": "0 days 00:01:18.870000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 7,
+    "position": 8,
+    "lap_time": "0 days 00:01:18.744000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 8,
+    "position": 8,
+    "lap_time": "0 days 00:01:18.146000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 9,
+    "position": 8,
+    "lap_time": "0 days 00:01:18.318000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 10,
+    "position": 8,
+    "lap_time": "0 days 00:01:18.168000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 11,
+    "position": 8,
+    "lap_time": "0 days 00:01:18.858000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 12,
+    "position": 8,
+    "lap_time": "0 days 00:01:18.184000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 13,
+    "position": 8,
+    "lap_time": "0 days 00:01:18.384000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 14,
+    "position": 8,
+    "lap_time": "0 days 00:01:18.314000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 15,
+    "position": 8,
+    "lap_time": "0 days 00:01:17.889000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 16,
+    "position": 8,
+    "lap_time": "0 days 00:01:17.801000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 17,
+    "position": 8,
+    "lap_time": "0 days 00:01:17.580000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 18,
+    "position": 8,
+    "lap_time": "0 days 00:01:17.549000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 19,
+    "position": 8,
+    "lap_time": "0 days 00:01:17.553000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 20,
+    "position": 8,
+    "lap_time": "0 days 00:01:17.876000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 21,
+    "position": 8,
+    "lap_time": "0 days 00:01:17.842000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 22,
+    "position": 8,
+    "lap_time": "0 days 00:01:17.484000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 23,
+    "position": 8,
+    "lap_time": "0 days 00:01:17.628000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 24,
+    "position": 8,
+    "lap_time": "0 days 00:01:17.463000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 25,
+    "position": 8,
+    "lap_time": "0 days 00:01:17.753000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 26,
+    "position": 8,
+    "lap_time": "0 days 00:01:17.569000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 27,
+    "position": 8,
+    "lap_time": "0 days 00:01:17.383000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 28,
+    "position": 8,
+    "lap_time": "0 days 00:01:17.533000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 29,
+    "position": 8,
+    "lap_time": "0 days 00:01:17.265000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 30,
+    "position": 7,
+    "lap_time": "0 days 00:01:51.318000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 31,
+    "position": 7,
+    "lap_time": "0 days 00:01:48.232000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 32,
+    "position": 7,
+    "lap_time": "0 days 00:01:21.248000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 33,
+    "position": 7,
+    "lap_time": "0 days 00:01:18.433000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 34,
+    "position": 7,
+    "lap_time": "0 days 00:01:18.177000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 35,
+    "position": 7,
+    "lap_time": "0 days 00:01:17.370000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 36,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.844000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 37,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.974000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 38,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.993000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 39,
+    "position": 7,
+    "lap_time": "0 days 00:01:17.192000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 40,
+    "position": 7,
+    "lap_time": "0 days 00:01:17.472000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 41,
+    "position": 7,
+    "lap_time": "0 days 00:01:17.009000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 42,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.718000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 43,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.598000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 44,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.686000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 45,
+    "position": 7,
+    "lap_time": "0 days 00:01:33.560000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 46,
+    "position": 7,
+    "lap_time": "0 days 00:01:18.339000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 47,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.885000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 48,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.853000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 49,
+    "position": 7,
+    "lap_time": "0 days 00:01:19.196000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 50,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.146000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 51,
+    "position": 7,
+    "lap_time": "0 days 00:01:21.826000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 52,
+    "position": 7,
+    "lap_time": "0 days 00:01:42.649000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 53,
+    "position": 7,
+    "lap_time": "0 days 00:01:22.620000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 54,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.331000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 55,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.080000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 56,
+    "position": 7,
+    "lap_time": "0 days 00:01:15.940000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 57,
+    "position": 7,
+    "lap_time": "0 days 00:01:15.806000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 58,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.103000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 59,
+    "position": 7,
+    "lap_time": "0 days 00:01:15.604000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 60,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.152000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 61,
+    "position": 7,
+    "lap_time": "0 days 00:01:15.981000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 62,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.017000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 63,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.056000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 64,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.854000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 65,
+    "position": 7,
+    "lap_time": "0 days 00:01:17.862000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 66,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.441000"
+  },
+  {
+    "driver": "LAW",
+    "lap": 67,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.427000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 1,
+    "position": 15,
+    "lap_time": "0 days 00:01:36.762000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 2,
+    "position": 12,
+    "lap_time": "0 days 00:01:25.696000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 3,
+    "position": 12,
+    "lap_time": "0 days 00:01:21.685000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 4,
+    "position": 12,
+    "lap_time": "0 days 00:01:21.625000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 5,
+    "position": 12,
+    "lap_time": "0 days 00:01:20.708000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 6,
+    "position": 13,
+    "lap_time": "0 days 00:01:20.625000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 7,
+    "position": 15,
+    "lap_time": "0 days 00:01:23.526000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 8,
+    "position": 15,
+    "lap_time": "0 days 00:01:19.653000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 9,
+    "position": 15,
+    "lap_time": "0 days 00:01:19.102000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 10,
+    "position": 15,
+    "lap_time": "0 days 00:01:18.505000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 11,
+    "position": 15,
+    "lap_time": "0 days 00:01:19.001000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 12,
+    "position": 13,
+    "lap_time": "0 days 00:01:19.613000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 13,
+    "position": 13,
+    "lap_time": "0 days 00:01:19.544000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 14,
+    "position": 14,
+    "lap_time": "0 days 00:01:19.115000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 15,
+    "position": 13,
+    "lap_time": "0 days 00:01:19.683000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 16,
+    "position": 16,
+    "lap_time": "0 days 00:01:38.391000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 17,
+    "position": 17,
+    "lap_time": "0 days 00:01:25.162000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 18,
+    "position": 17,
+    "lap_time": "0 days 00:01:19.519000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 19,
+    "position": 16,
+    "lap_time": "0 days 00:01:19.385000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 20,
+    "position": 16,
+    "lap_time": "0 days 00:01:18.690000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 21,
+    "position": 15,
+    "lap_time": "0 days 00:01:18.608000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 22,
+    "position": 15,
+    "lap_time": "0 days 00:01:18.640000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 23,
+    "position": 15,
+    "lap_time": "0 days 00:01:18.287000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 24,
+    "position": 15,
+    "lap_time": "0 days 00:01:18.337000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 25,
+    "position": 15,
+    "lap_time": "0 days 00:01:18.572000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 26,
+    "position": 15,
+    "lap_time": "0 days 00:01:18.264000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 27,
+    "position": 16,
+    "lap_time": "0 days 00:01:19.136000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 28,
+    "position": 16,
+    "lap_time": "0 days 00:01:18.606000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 29,
+    "position": 16,
+    "lap_time": "0 days 00:01:34.140000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 30,
+    "position": 15,
+    "lap_time": "0 days 00:02:10.988000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 31,
+    "position": 15,
+    "lap_time": "0 days 00:01:28.276000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 32,
+    "position": 15,
+    "lap_time": "0 days 00:01:19.505000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 33,
+    "position": 15,
+    "lap_time": "0 days 00:01:18.316000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 34,
+    "position": 15,
+    "lap_time": "0 days 00:01:20.216000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 35,
+    "position": 15,
+    "lap_time": "0 days 00:01:17.259000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 36,
+    "position": 15,
+    "lap_time": "0 days 00:01:17.358000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 37,
+    "position": 15,
+    "lap_time": "0 days 00:01:17.592000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 38,
+    "position": 16,
+    "lap_time": "0 days 00:01:18.133000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 39,
+    "position": 14,
+    "lap_time": "0 days 00:01:20.237000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 40,
+    "position": 15,
+    "lap_time": "0 days 00:01:17.402000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 41,
+    "position": 14,
+    "lap_time": "0 days 00:01:18.583000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 42,
+    "position": 14,
+    "lap_time": "0 days 00:01:18.553000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 43,
+    "position": 14,
+    "lap_time": "0 days 00:01:16.675000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 44,
+    "position": 14,
+    "lap_time": "0 days 00:01:33.203000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 45,
+    "position": 14,
+    "lap_time": "0 days 00:01:17.753000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 46,
+    "position": 14,
+    "lap_time": "0 days 00:01:18.854000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 47,
+    "position": 14,
+    "lap_time": "0 days 00:01:19.745000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 48,
+    "position": 14,
+    "lap_time": "0 days 00:01:18.951000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 49,
+    "position": 14,
+    "lap_time": "0 days 00:01:17.314000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 50,
+    "position": 14,
+    "lap_time": "0 days 00:01:32.532000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 51,
+    "position": 14,
+    "lap_time": "0 days 00:01:38.580000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 52,
+    "position": 14,
+    "lap_time": "0 days 00:01:20.475000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 53,
+    "position": 14,
+    "lap_time": "0 days 00:01:18.340000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 54,
+    "position": 14,
+    "lap_time": "0 days 00:01:16.978000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 55,
+    "position": 14,
+    "lap_time": "0 days 00:01:18.384000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 56,
+    "position": 14,
+    "lap_time": "0 days 00:01:16.724000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 57,
+    "position": 14,
+    "lap_time": "0 days 00:01:16.912000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 58,
+    "position": 14,
+    "lap_time": "0 days 00:01:16.914000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 59,
+    "position": 14,
+    "lap_time": "0 days 00:01:16.882000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 60,
+    "position": 14,
+    "lap_time": "0 days 00:01:16.765000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 61,
+    "position": 14,
+    "lap_time": "0 days 00:01:17.516000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 62,
+    "position": 14,
+    "lap_time": "0 days 00:01:16.992000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 63,
+    "position": 14,
+    "lap_time": "0 days 00:01:16.836000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 64,
+    "position": 14,
+    "lap_time": "0 days 00:01:16.577000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 65,
+    "position": 14,
+    "lap_time": "0 days 00:01:16.739000"
+  },
+  {
+    "driver": "OCO",
+    "lap": 66,
+    "position": 14,
+    "lap_time": "0 days 00:01:16.754000"
+  },
+  {
+    "driver": "COL",
+    "lap": 1,
+    "position": 8,
+    "lap_time": "0 days 00:01:32.675000"
+  },
+  {
+    "driver": "COL",
+    "lap": 2,
+    "position": 7,
+    "lap_time": "0 days 00:01:22.225000"
+  },
+  {
+    "driver": "COL",
+    "lap": 3,
+    "position": 7,
+    "lap_time": "0 days 00:01:20.994000"
+  },
+  {
+    "driver": "COL",
+    "lap": 4,
+    "position": 7,
+    "lap_time": "0 days 00:01:20.043000"
+  },
+  {
+    "driver": "COL",
+    "lap": 5,
+    "position": 7,
+    "lap_time": "0 days 00:01:18.976000"
+  },
+  {
+    "driver": "COL",
+    "lap": 6,
+    "position": 7,
+    "lap_time": "0 days 00:01:18.865000"
+  },
+  {
+    "driver": "COL",
+    "lap": 7,
+    "position": 7,
+    "lap_time": "0 days 00:01:18.543000"
+  },
+  {
+    "driver": "COL",
+    "lap": 8,
+    "position": 7,
+    "lap_time": "0 days 00:01:18.287000"
+  },
+  {
+    "driver": "COL",
+    "lap": 9,
+    "position": 7,
+    "lap_time": "0 days 00:01:18.308000"
+  },
+  {
+    "driver": "COL",
+    "lap": 10,
+    "position": 7,
+    "lap_time": "0 days 00:01:18.004000"
+  },
+  {
+    "driver": "COL",
+    "lap": 11,
+    "position": 7,
+    "lap_time": "0 days 00:01:18.217000"
+  },
+  {
+    "driver": "COL",
+    "lap": 12,
+    "position": 7,
+    "lap_time": "0 days 00:01:17.702000"
+  },
+  {
+    "driver": "COL",
+    "lap": 13,
+    "position": 7,
+    "lap_time": "0 days 00:01:18.329000"
+  },
+  {
+    "driver": "COL",
+    "lap": 14,
+    "position": 7,
+    "lap_time": "0 days 00:01:17.828000"
+  },
+  {
+    "driver": "COL",
+    "lap": 15,
+    "position": 7,
+    "lap_time": "0 days 00:01:17.482000"
+  },
+  {
+    "driver": "COL",
+    "lap": 16,
+    "position": 7,
+    "lap_time": "0 days 00:01:17.292000"
+  },
+  {
+    "driver": "COL",
+    "lap": 17,
+    "position": 7,
+    "lap_time": "0 days 00:01:17.138000"
+  },
+  {
+    "driver": "COL",
+    "lap": 18,
+    "position": 7,
+    "lap_time": "0 days 00:01:17.015000"
+  },
+  {
+    "driver": "COL",
+    "lap": 19,
+    "position": 7,
+    "lap_time": "0 days 00:01:17.364000"
+  },
+  {
+    "driver": "COL",
+    "lap": 20,
+    "position": 7,
+    "lap_time": "0 days 00:01:17.018000"
+  },
+  {
+    "driver": "COL",
+    "lap": 21,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.863000"
+  },
+  {
+    "driver": "COL",
+    "lap": 22,
+    "position": 7,
+    "lap_time": "0 days 00:01:17.135000"
+  },
+  {
+    "driver": "COL",
+    "lap": 23,
+    "position": 7,
+    "lap_time": "0 days 00:01:17.071000"
+  },
+  {
+    "driver": "COL",
+    "lap": 24,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.828000"
+  },
+  {
+    "driver": "COL",
+    "lap": 25,
+    "position": 7,
+    "lap_time": "0 days 00:01:17.086000"
+  },
+  {
+    "driver": "COL",
+    "lap": 26,
+    "position": 7,
+    "lap_time": "0 days 00:01:17.102000"
+  },
+  {
+    "driver": "COL",
+    "lap": 27,
+    "position": 7,
+    "lap_time": "0 days 00:01:17.474000"
+  },
+  {
+    "driver": "COL",
+    "lap": 28,
+    "position": 7,
+    "lap_time": "0 days 00:01:17.065000"
+  },
+  {
+    "driver": "COL",
+    "lap": 29,
+    "position": 7,
+    "lap_time": "0 days 00:01:16.705000"
+  },
+  {
+    "driver": "COL",
+    "lap": 30,
+    "position": 6,
+    "lap_time": "0 days 00:01:48.947000"
+  },
+  {
+    "driver": "COL",
+    "lap": 31,
+    "position": 6,
+    "lap_time": "0 days 00:01:45.337000"
+  },
+  {
+    "driver": "COL",
+    "lap": 32,
+    "position": 6,
+    "lap_time": "0 days 00:01:26.513000"
+  },
+  {
+    "driver": "COL",
+    "lap": 33,
+    "position": 6,
+    "lap_time": "0 days 00:01:18.797000"
+  },
+  {
+    "driver": "COL",
+    "lap": 34,
+    "position": 6,
+    "lap_time": "0 days 00:01:17.822000"
+  },
+  {
+    "driver": "COL",
+    "lap": 35,
+    "position": 6,
+    "lap_time": "0 days 00:01:17.335000"
+  },
+  {
+    "driver": "COL",
+    "lap": 36,
+    "position": 6,
+    "lap_time": "0 days 00:01:17.239000"
+  },
+  {
+    "driver": "COL",
+    "lap": 37,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.672000"
+  },
+  {
+    "driver": "COL",
+    "lap": 38,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.546000"
+  },
+  {
+    "driver": "COL",
+    "lap": 39,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.679000"
+  },
+  {
+    "driver": "COL",
+    "lap": 40,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.879000"
+  },
+  {
+    "driver": "COL",
+    "lap": 41,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.790000"
+  },
+  {
+    "driver": "COL",
+    "lap": 42,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.618000"
+  },
+  {
+    "driver": "COL",
+    "lap": 43,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.926000"
+  },
+  {
+    "driver": "COL",
+    "lap": 44,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.249000"
+  },
+  {
+    "driver": "COL",
+    "lap": 45,
+    "position": 6,
+    "lap_time": "0 days 00:01:30.323000"
+  },
+  {
+    "driver": "COL",
+    "lap": 46,
+    "position": 6,
+    "lap_time": "0 days 00:01:19.597000"
+  },
+  {
+    "driver": "COL",
+    "lap": 47,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.621000"
+  },
+  {
+    "driver": "COL",
+    "lap": 48,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.610000"
+  },
+  {
+    "driver": "COL",
+    "lap": 49,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.537000"
+  },
+  {
+    "driver": "COL",
+    "lap": 50,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.310000"
+  },
+  {
+    "driver": "COL",
+    "lap": 51,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.253000"
+  },
+  {
+    "driver": "COL",
+    "lap": 52,
+    "position": 6,
+    "lap_time": "0 days 00:01:42.944000"
+  },
+  {
+    "driver": "COL",
+    "lap": 53,
+    "position": 6,
+    "lap_time": "0 days 00:01:27.366000"
+  },
+  {
+    "driver": "COL",
+    "lap": 54,
+    "position": 6,
+    "lap_time": "0 days 00:01:17.677000"
+  },
+  {
+    "driver": "COL",
+    "lap": 55,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.809000"
+  },
+  {
+    "driver": "COL",
+    "lap": 56,
+    "position": 6,
+    "lap_time": "0 days 00:01:17.930000"
+  },
+  {
+    "driver": "COL",
+    "lap": 57,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.511000"
+  },
+  {
+    "driver": "COL",
+    "lap": 58,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.368000"
+  },
+  {
+    "driver": "COL",
+    "lap": 59,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.087000"
+  },
+  {
+    "driver": "COL",
+    "lap": 60,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.190000"
+  },
+  {
+    "driver": "COL",
+    "lap": 61,
+    "position": 6,
+    "lap_time": "0 days 00:01:18.473000"
+  },
+  {
+    "driver": "COL",
+    "lap": 62,
+    "position": 6,
+    "lap_time": "0 days 00:01:15.765000"
+  },
+  {
+    "driver": "COL",
+    "lap": 63,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.286000"
+  },
+  {
+    "driver": "COL",
+    "lap": 64,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.045000"
+  },
+  {
+    "driver": "COL",
+    "lap": 65,
+    "position": 6,
+    "lap_time": "0 days 00:01:15.980000"
+  },
+  {
+    "driver": "COL",
+    "lap": 66,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.141000"
+  },
+  {
+    "driver": "COL",
+    "lap": 67,
+    "position": 6,
+    "lap_time": "0 days 00:01:15.462000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 1,
+    "position": 4,
+    "lap_time": "0 days 00:01:28.522000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 2,
+    "position": 3,
+    "lap_time": "0 days 00:01:20.670000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 3,
+    "position": 3,
+    "lap_time": "0 days 00:01:19.708000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 4,
+    "position": 3,
+    "lap_time": "0 days 00:01:17.993000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 5,
+    "position": 3,
+    "lap_time": "0 days 00:01:17.455000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 6,
+    "position": 3,
+    "lap_time": "0 days 00:01:17.014000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 7,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.982000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 8,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.661000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 9,
+    "position": 4,
+    "lap_time": "0 days 00:01:17.920000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 10,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.420000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 11,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.463000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 12,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.227000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 13,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.482000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 14,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.398000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 15,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.259000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 16,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.007000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 17,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.068000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 18,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.171000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 19,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.064000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 20,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.961000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 21,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.853000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 22,
+    "position": 4,
+    "lap_time": "0 days 00:01:20.199000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 23,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.484000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 24,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.503000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 25,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.404000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 26,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.433000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 27,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.415000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 28,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.180000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 29,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.374000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 30,
+    "position": 3,
+    "lap_time": "0 days 00:01:18.973000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 31,
+    "position": 3,
+    "lap_time": "0 days 00:02:02.954000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 32,
+    "position": 3,
+    "lap_time": "0 days 00:01:36.411000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 33,
+    "position": 3,
+    "lap_time": "0 days 00:01:17.975000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 34,
+    "position": 3,
+    "lap_time": "0 days 00:01:16.498000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 35,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.772000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 36,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.650000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 37,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.285000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 38,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.553000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 39,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.386000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 40,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.139000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 41,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.457000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 42,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.243000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 43,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.285000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 44,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.208000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 45,
+    "position": 3,
+    "lap_time": "0 days 00:01:14.960000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 46,
+    "position": 3,
+    "lap_time": "0 days 00:01:32.168000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 47,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.411000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 48,
+    "position": 3,
+    "lap_time": "0 days 00:01:14.914000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 49,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.186000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 50,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.381000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 51,
+    "position": 3,
+    "lap_time": "0 days 00:01:14.962000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 52,
+    "position": 3,
+    "lap_time": "0 days 00:01:19.569000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 53,
+    "position": 3,
+    "lap_time": "0 days 00:01:42.768000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 54,
+    "position": 3,
+    "lap_time": "0 days 00:01:21.045000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 55,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.090000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 56,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.172000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 57,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.983000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 58,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.459000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 59,
+    "position": 3,
+    "lap_time": "0 days 00:01:15.145000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 60,
+    "position": 3,
+    "lap_time": "0 days 00:01:14.751000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 61,
+    "position": 3,
+    "lap_time": "0 days 00:01:14.573000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 62,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.116000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 63,
+    "position": 2,
+    "lap_time": "0 days 00:01:14.890000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 64,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.069000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 65,
+    "position": 2,
+    "lap_time": "0 days 00:01:14.689000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 66,
+    "position": 2,
+    "lap_time": "0 days 00:01:14.801000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 67,
+    "position": 2,
+    "lap_time": "0 days 00:01:14.699000"
+  },
+  {
+    "driver": "HAM",
+    "lap": 68,
+    "position": 2,
+    "lap_time": "0 days 00:01:14.646000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 1,
+    "position": 13,
+    "lap_time": "0 days 00:01:35.549000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 2,
+    "position": 20,
+    "lap_time": "0 days 00:01:47.354000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 3,
+    "position": 19,
+    "lap_time": "0 days 00:01:27.141000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 4,
+    "position": 19,
+    "lap_time": "0 days 00:01:21.219000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 5,
+    "position": 19,
+    "lap_time": "0 days 00:01:19.840000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 6,
+    "position": 19,
+    "lap_time": "0 days 00:01:19.308000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 7,
+    "position": 19,
+    "lap_time": "0 days 00:01:18.545000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 8,
+    "position": 19,
+    "lap_time": "0 days 00:01:18.516000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 9,
+    "position": 19,
+    "lap_time": "0 days 00:01:18.353000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 10,
+    "position": 19,
+    "lap_time": "0 days 00:01:17.931000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 11,
+    "position": 18,
+    "lap_time": "0 days 00:01:18.468000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 12,
+    "position": 16,
+    "lap_time": "0 days 00:01:18.445000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 13,
+    "position": 16,
+    "lap_time": "0 days 00:01:18.279000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 14,
+    "position": 16,
+    "lap_time": "0 days 00:01:17.698000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 15,
+    "position": 16,
+    "lap_time": "0 days 00:01:17.904000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 16,
+    "position": 15,
+    "lap_time": "0 days 00:01:17.752000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 17,
+    "position": 15,
+    "lap_time": "0 days 00:01:17.701000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 18,
+    "position": 16,
+    "lap_time": "0 days 00:01:34.414000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 19,
+    "position": 17,
+    "lap_time": "0 days 00:01:25.108000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 20,
+    "position": 17,
+    "lap_time": "0 days 00:01:18.990000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 21,
+    "position": 16,
+    "lap_time": "0 days 00:01:19.980000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 22,
+    "position": 16,
+    "lap_time": "0 days 00:01:18.210000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 23,
+    "position": 16,
+    "lap_time": "0 days 00:01:17.711000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 24,
+    "position": 16,
+    "lap_time": "0 days 00:01:17.483000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 25,
+    "position": 16,
+    "lap_time": "0 days 00:01:17.683000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 26,
+    "position": 16,
+    "lap_time": "0 days 00:01:17.708000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 27,
+    "position": 15,
+    "lap_time": "0 days 00:01:17.971000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 28,
+    "position": 15,
+    "lap_time": "0 days 00:01:17.356000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 29,
+    "position": 15,
+    "lap_time": "0 days 00:01:30.324000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 30,
+    "position": 14,
+    "lap_time": "0 days 00:01:44.804000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 31,
+    "position": 14,
+    "lap_time": "0 days 00:01:32.626000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 32,
+    "position": 14,
+    "lap_time": "0 days 00:01:18.791000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 33,
+    "position": 14,
+    "lap_time": "0 days 00:01:17.815000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 34,
+    "position": 14,
+    "lap_time": "0 days 00:01:17.508000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 35,
+    "position": 14,
+    "lap_time": "0 days 00:01:17.109000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 36,
+    "position": 14,
+    "lap_time": "0 days 00:01:16.863000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 37,
+    "position": 14,
+    "lap_time": "0 days 00:01:16.684000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 38,
+    "position": 14,
+    "lap_time": "0 days 00:01:16.549000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 39,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.418000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 40,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.615000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 41,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.627000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 42,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.402000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 43,
+    "position": 13,
+    "lap_time": "0 days 00:01:18.144000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 44,
+    "position": 13,
+    "lap_time": "0 days 00:01:25.754000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 45,
+    "position": 13,
+    "lap_time": "0 days 00:01:24.257000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 46,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.663000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 47,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.657000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 48,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.266000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 49,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.762000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 50,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.221000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 51,
+    "position": 12,
+    "lap_time": "0 days 00:01:36.971000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 52,
+    "position": 12,
+    "lap_time": "0 days 00:01:36.299000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 53,
+    "position": 12,
+    "lap_time": "0 days 00:01:17.669000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 54,
+    "position": 12,
+    "lap_time": "0 days 00:01:17.121000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 55,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.951000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 56,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.730000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 57,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.799000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 58,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.699000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 59,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.371000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 60,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.569000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 61,
+    "position": 12,
+    "lap_time": "0 days 00:01:17.325000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 62,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.933000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 63,
+    "position": 13,
+    "lap_time": "0 days 00:01:17.439000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 64,
+    "position": 13,
+    "lap_time": "0 days 00:01:20.499000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 65,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.487000"
+  },
+  {
+    "driver": "BOR",
+    "lap": 66,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.576000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 1,
+    "position": 16,
+    "lap_time": "0 days 00:01:38.114000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 2,
+    "position": 19,
+    "lap_time": "0 days 00:01:42.459000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 3,
+    "position": 18,
+    "lap_time": "0 days 00:01:26.386000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 4,
+    "position": 18,
+    "lap_time": "0 days 00:01:19.821000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 5,
+    "position": 18,
+    "lap_time": "0 days 00:01:18.605000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 6,
+    "position": 17,
+    "lap_time": "0 days 00:01:18.184000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 7,
+    "position": 17,
+    "lap_time": "0 days 00:01:18.136000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 8,
+    "position": 16,
+    "lap_time": "0 days 00:01:17.973000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 9,
+    "position": 16,
+    "lap_time": "0 days 00:01:17.596000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 10,
+    "position": 16,
+    "lap_time": "0 days 00:01:17.368000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 11,
+    "position": 16,
+    "lap_time": "0 days 00:01:17.454000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 12,
+    "position": 14,
+    "lap_time": "0 days 00:01:18.394000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 13,
+    "position": 14,
+    "lap_time": "0 days 00:01:17.618000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 14,
+    "position": 13,
+    "lap_time": "0 days 00:01:17.046000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 15,
+    "position": 11,
+    "lap_time": "0 days 00:01:18.961000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 16,
+    "position": 11,
+    "lap_time": "0 days 00:01:17.544000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 17,
+    "position": 11,
+    "lap_time": "0 days 00:01:17.221000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 18,
+    "position": 11,
+    "lap_time": "0 days 00:01:17.169000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 19,
+    "position": 11,
+    "lap_time": "0 days 00:01:17.479000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 20,
+    "position": 11,
+    "lap_time": "0 days 00:01:17.132000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 21,
+    "position": 11,
+    "lap_time": "0 days 00:01:17.224000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 22,
+    "position": 11,
+    "lap_time": "0 days 00:01:17.215000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 23,
+    "position": 11,
+    "lap_time": "0 days 00:01:16.998000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 24,
+    "position": 11,
+    "lap_time": "0 days 00:01:17.140000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 25,
+    "position": 11,
+    "lap_time": "0 days 00:01:16.837000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 26,
+    "position": 11,
+    "lap_time": "0 days 00:01:16.655000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 27,
+    "position": 11,
+    "lap_time": "0 days 00:01:16.989000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 28,
+    "position": 11,
+    "lap_time": "0 days 00:01:17.059000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 29,
+    "position": 11,
+    "lap_time": "0 days 00:01:16.736000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 30,
+    "position": 10,
+    "lap_time": "0 days 00:01:56.283000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 31,
+    "position": 10,
+    "lap_time": "0 days 00:01:44.583000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 32,
+    "position": 10,
+    "lap_time": "0 days 00:01:19.792000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 33,
+    "position": 10,
+    "lap_time": "0 days 00:01:18.600000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 34,
+    "position": 10,
+    "lap_time": "0 days 00:01:18.742000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 35,
+    "position": 10,
+    "lap_time": "0 days 00:01:17.168000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 36,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.599000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 37,
+    "position": 10,
+    "lap_time": "0 days 00:01:18.961000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 38,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.517000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 39,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.764000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 40,
+    "position": 9,
+    "lap_time": "0 days 00:01:18.422000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 41,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.652000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 42,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.832000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 43,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.403000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 44,
+    "position": 9,
+    "lap_time": "0 days 00:01:18.501000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 45,
+    "position": 9,
+    "lap_time": "0 days 00:01:34.901000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 46,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.467000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 47,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.984000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 48,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.314000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 49,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.509000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 50,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.313000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 51,
+    "position": 9,
+    "lap_time": "0 days 00:01:32.657000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 52,
+    "position": 9,
+    "lap_time": "0 days 00:01:37.976000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 53,
+    "position": 9,
+    "lap_time": "0 days 00:01:17.762000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 54,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.764000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 55,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.854000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 56,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.091000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 57,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.319000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 58,
+    "position": 9,
+    "lap_time": "0 days 00:01:17.244000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 59,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.331000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 60,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.034000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 61,
+    "position": 9,
+    "lap_time": "0 days 00:01:17.440000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 62,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.497000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 63,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.373000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 64,
+    "position": 9,
+    "lap_time": "0 days 00:01:15.888000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 65,
+    "position": 9,
+    "lap_time": "0 days 00:01:15.852000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 66,
+    "position": 9,
+    "lap_time": "0 days 00:01:19.410000"
+  },
+  {
+    "driver": "SAI",
+    "lap": 67,
+    "position": 9,
+    "lap_time": "0 days 00:01:16.460000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 1,
+    "position": 7,
+    "lap_time": "0 days 00:01:31.557000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 2,
+    "position": 6,
+    "lap_time": "0 days 00:01:20.676000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 3,
+    "position": 6,
+    "lap_time": "0 days 00:01:19.281000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 4,
+    "position": 6,
+    "lap_time": "0 days 00:01:18.960000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 5,
+    "position": 6,
+    "lap_time": "0 days 00:01:17.913000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 6,
+    "position": 6,
+    "lap_time": "0 days 00:01:17.838000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 7,
+    "position": 6,
+    "lap_time": "0 days 00:01:17.164000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 8,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.882000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 9,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.898000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 10,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.362000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 11,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.222000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 12,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.662000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 13,
+    "position": 6,
+    "lap_time": "0 days 00:01:17.060000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 14,
+    "position": 6,
+    "lap_time": "0 days 00:01:17.466000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 15,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.841000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 16,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.537000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 17,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.499000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 18,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.732000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 19,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.475000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 20,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.515000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 21,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.282000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 22,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.322000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 23,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.176000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 24,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.427000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 25,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.560000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 26,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.153000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 27,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.318000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 28,
+    "position": 6,
+    "lap_time": "0 days 00:01:16.629000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 29,
+    "position": 6,
+    "lap_time": "0 days 00:01:17.093000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 30,
+    "position": 5,
+    "lap_time": "0 days 00:01:22.318000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 31,
+    "position": 4,
+    "lap_time": "0 days 00:01:57.518000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 32,
+    "position": 4,
+    "lap_time": "0 days 00:01:36.382000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 33,
+    "position": 4,
+    "lap_time": "0 days 00:01:18.694000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 34,
+    "position": 4,
+    "lap_time": "0 days 00:01:17.350000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 35,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.482000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 36,
+    "position": 4,
+    "lap_time": "0 days 00:01:16.026000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 37,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.459000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 38,
+    "position": 4,
+    "lap_time": "0 days 00:01:15.412000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 39,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.512000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 40,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.248000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 41,
+    "position": 5,
+    "lap_time": "0 days 00:01:15.615000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 42,
+    "position": 5,
+    "lap_time": "0 days 00:01:15.781000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 43,
+    "position": 5,
+    "lap_time": "0 days 00:01:15.463000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 44,
+    "position": 5,
+    "lap_time": "0 days 00:01:15.749000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 45,
+    "position": 5,
+    "lap_time": "0 days 00:01:15.361000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 46,
+    "position": 5,
+    "lap_time": "0 days 00:01:31.100000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 47,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.888000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 48,
+    "position": 5,
+    "lap_time": "0 days 00:01:15.575000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 49,
+    "position": 5,
+    "lap_time": "0 days 00:01:15.673000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 50,
+    "position": 5,
+    "lap_time": "0 days 00:01:15.566000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 51,
+    "position": 5,
+    "lap_time": "0 days 00:01:15.511000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 52,
+    "position": 5,
+    "lap_time": "0 days 00:01:50.309000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 53,
+    "position": 5,
+    "lap_time": "0 days 00:01:37.681000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 54,
+    "position": 5,
+    "lap_time": "0 days 00:01:17.624000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 55,
+    "position": 5,
+    "lap_time": "0 days 00:01:15.995000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 56,
+    "position": 5,
+    "lap_time": "0 days 00:01:15.163000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 57,
+    "position": 5,
+    "lap_time": "0 days 00:01:15.010000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 58,
+    "position": 5,
+    "lap_time": "0 days 00:01:14.758000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 59,
+    "position": 5,
+    "lap_time": "0 days 00:01:15.255000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 60,
+    "position": 5,
+    "lap_time": "0 days 00:01:15.008000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 61,
+    "position": 5,
+    "lap_time": "0 days 00:01:15.049000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 62,
+    "position": 5,
+    "lap_time": "0 days 00:01:42.996000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 63,
+    "position": 5,
+    "lap_time": "0 days 00:01:19.543000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 64,
+    "position": 5,
+    "lap_time": "0 days 00:01:15.399000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 65,
+    "position": 5,
+    "lap_time": "0 days 00:01:15.010000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 66,
+    "position": 5,
+    "lap_time": "0 days 00:01:16.230000"
+  },
+  {
+    "driver": "HAD",
+    "lap": 67,
+    "position": 5,
+    "lap_time": "0 days 00:01:14.578000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 1,
+    "position": 3,
+    "lap_time": "0 days 00:01:27.965000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 2,
+    "position": 2,
+    "lap_time": "0 days 00:01:20.925000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 3,
+    "position": 2,
+    "lap_time": "0 days 00:01:19.420000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 4,
+    "position": 2,
+    "lap_time": "0 days 00:01:17.945000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 5,
+    "position": 2,
+    "lap_time": "0 days 00:01:17.034000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 6,
+    "position": 1,
+    "lap_time": "0 days 00:01:16.365000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 7,
+    "position": 1,
+    "lap_time": "0 days 00:01:16.584000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 8,
+    "position": 1,
+    "lap_time": "0 days 00:01:16.105000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 9,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.796000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 10,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.778000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 11,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.572000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 12,
+    "position": 1,
+    "lap_time": "0 days 00:01:16.804000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 13,
+    "position": 1,
+    "lap_time": "0 days 00:01:17.341000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 14,
+    "position": 1,
+    "lap_time": "0 days 00:01:16.192000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 15,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.791000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 16,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.477000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 17,
+    "position": 1,
+    "lap_time": "0 days 00:01:16.545000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 18,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.735000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 19,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.576000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 20,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.538000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 21,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.759000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 22,
+    "position": 2,
+    "lap_time": "0 days 00:01:16.657000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 23,
+    "position": 2,
+    "lap_time": "0 days 00:01:15.877000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 24,
+    "position": 2,
+    "lap_time": "0 days 00:01:16.828000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 25,
+    "position": 1,
+    "lap_time": "0 days 00:01:17.038000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 26,
+    "position": 1,
+    "lap_time": "0 days 00:01:16.321000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 27,
+    "position": 1,
+    "lap_time": "0 days 00:01:16.273000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 28,
+    "position": 1,
+    "lap_time": "0 days 00:01:16.272000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 29,
+    "position": 1,
+    "lap_time": "0 days 00:01:15.541000"
+  },
+  {
+    "driver": "RUS",
+    "lap": 30,
+    "position": null,
+    "lap_time": "NaT"
+  },
+  {
+    "driver": "BOT",
+    "lap": 1,
+    "position": 18,
+    "lap_time": "0 days 00:01:38.731000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 2,
+    "position": 15,
+    "lap_time": "0 days 00:01:27.677000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 3,
+    "position": 21,
+    "lap_time": "0 days 00:01:47.804000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 4,
+    "position": 21,
+    "lap_time": "0 days 00:01:26.794000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 5,
+    "position": 21,
+    "lap_time": "0 days 00:01:22.238000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 6,
+    "position": 21,
+    "lap_time": "0 days 00:01:21.040000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 7,
+    "position": 21,
+    "lap_time": "0 days 00:01:20.289000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 8,
+    "position": 21,
+    "lap_time": "0 days 00:01:19.925000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 9,
+    "position": 21,
+    "lap_time": "0 days 00:01:39.439000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 10,
+    "position": 21,
+    "lap_time": "0 days 00:01:26.030000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 11,
+    "position": 21,
+    "lap_time": "0 days 00:01:19.917000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 12,
+    "position": 20,
+    "lap_time": "0 days 00:01:22.238000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 13,
+    "position": 20,
+    "lap_time": "0 days 00:01:22.743000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 14,
+    "position": 20,
+    "lap_time": "0 days 00:01:19.361000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 15,
+    "position": 20,
+    "lap_time": "0 days 00:01:19.225000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 16,
+    "position": 20,
+    "lap_time": "0 days 00:01:19.532000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 17,
+    "position": 20,
+    "lap_time": "0 days 00:01:21.843000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 18,
+    "position": 20,
+    "lap_time": "0 days 00:01:21.105000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 19,
+    "position": 20,
+    "lap_time": "0 days 00:01:19.691000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 20,
+    "position": 20,
+    "lap_time": "0 days 00:01:22.553000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 21,
+    "position": 20,
+    "lap_time": "0 days 00:01:19.490000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 22,
+    "position": 20,
+    "lap_time": "0 days 00:01:20.964000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 23,
+    "position": 20,
+    "lap_time": "0 days 00:01:20.472000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 24,
+    "position": 20,
+    "lap_time": "0 days 00:01:21.847000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 25,
+    "position": 19,
+    "lap_time": "0 days 00:01:20.573000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 26,
+    "position": 19,
+    "lap_time": "0 days 00:01:19.458000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 27,
+    "position": 19,
+    "lap_time": "0 days 00:01:19.336000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 28,
+    "position": 19,
+    "lap_time": "0 days 00:01:30.428000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 29,
+    "position": 19,
+    "lap_time": "0 days 00:02:01.776000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 30,
+    "position": 18,
+    "lap_time": "0 days 00:01:29.383000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 31,
+    "position": 18,
+    "lap_time": "0 days 00:01:21.147000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 32,
+    "position": 18,
+    "lap_time": "0 days 00:01:19.967000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 33,
+    "position": 18,
+    "lap_time": "0 days 00:01:19.163000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 34,
+    "position": 18,
+    "lap_time": "0 days 00:01:19.240000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 35,
+    "position": 18,
+    "lap_time": "0 days 00:01:18.995000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 36,
+    "position": 18,
+    "lap_time": "0 days 00:01:18.887000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 37,
+    "position": 18,
+    "lap_time": "0 days 00:01:19.661000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 38,
+    "position": 18,
+    "lap_time": "0 days 00:01:18.929000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 39,
+    "position": 17,
+    "lap_time": "0 days 00:01:18.775000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 40,
+    "position": 17,
+    "lap_time": "0 days 00:01:18.856000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 41,
+    "position": 16,
+    "lap_time": "0 days 00:01:19.059000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 42,
+    "position": 16,
+    "lap_time": "0 days 00:01:19.412000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 43,
+    "position": 16,
+    "lap_time": "0 days 00:01:39.542000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 44,
+    "position": 16,
+    "lap_time": "0 days 00:01:22.115000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 45,
+    "position": 16,
+    "lap_time": "0 days 00:01:19.104000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 46,
+    "position": 16,
+    "lap_time": "0 days 00:01:25.292000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 47,
+    "position": 16,
+    "lap_time": "0 days 00:01:20.282000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 48,
+    "position": 16,
+    "lap_time": "0 days 00:01:18.670000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 49,
+    "position": 16,
+    "lap_time": "0 days 00:01:59.523000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 50,
+    "position": 16,
+    "lap_time": "0 days 00:01:39.569000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 51,
+    "position": 16,
+    "lap_time": "0 days 00:01:21.586000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 52,
+    "position": 16,
+    "lap_time": "0 days 00:01:22.701000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 53,
+    "position": 16,
+    "lap_time": "0 days 00:01:21.685000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 54,
+    "position": 16,
+    "lap_time": "0 days 00:01:19.358000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 55,
+    "position": 16,
+    "lap_time": "0 days 00:01:18.557000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 56,
+    "position": 16,
+    "lap_time": "0 days 00:01:21.066000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 57,
+    "position": 16,
+    "lap_time": "0 days 00:01:18.281000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 58,
+    "position": 16,
+    "lap_time": "0 days 00:01:19.584000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 59,
+    "position": 16,
+    "lap_time": "0 days 00:01:17.725000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 60,
+    "position": 16,
+    "lap_time": "0 days 00:01:18.083000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 61,
+    "position": 16,
+    "lap_time": "0 days 00:01:18.111000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 62,
+    "position": 16,
+    "lap_time": "0 days 00:01:18.251000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 63,
+    "position": 16,
+    "lap_time": "0 days 00:01:18.005000"
+  },
+  {
+    "driver": "BOT",
+    "lap": 64,
+    "position": 16,
+    "lap_time": "0 days 00:01:18.065000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 1,
+    "position": 21,
+    "lap_time": "0 days 00:01:45.524000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 2,
+    "position": 17,
+    "lap_time": "0 days 00:01:24.619000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 3,
+    "position": 16,
+    "lap_time": "0 days 00:01:21.819000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 4,
+    "position": 15,
+    "lap_time": "0 days 00:01:20.774000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 5,
+    "position": 15,
+    "lap_time": "0 days 00:01:19.266000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 6,
+    "position": 15,
+    "lap_time": "0 days 00:01:17.969000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 7,
+    "position": 14,
+    "lap_time": "0 days 00:01:17.405000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 8,
+    "position": 14,
+    "lap_time": "0 days 00:01:17.763000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 9,
+    "position": 13,
+    "lap_time": "0 days 00:01:17.857000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 10,
+    "position": 13,
+    "lap_time": "0 days 00:01:17.837000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 11,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.989000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 12,
+    "position": 19,
+    "lap_time": "0 days 00:01:49.686000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 13,
+    "position": 19,
+    "lap_time": "0 days 00:01:23.843000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 14,
+    "position": 18,
+    "lap_time": "0 days 00:01:17.666000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 15,
+    "position": 17,
+    "lap_time": "0 days 00:01:19.199000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 16,
+    "position": 17,
+    "lap_time": "0 days 00:01:17.308000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 17,
+    "position": 16,
+    "lap_time": "0 days 00:01:17.165000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 18,
+    "position": 15,
+    "lap_time": "0 days 00:01:16.666000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 19,
+    "position": 15,
+    "lap_time": "0 days 00:01:17.523000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 20,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.616000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 21,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.292000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 22,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.727000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 23,
+    "position": 13,
+    "lap_time": "0 days 00:01:17.369000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 24,
+    "position": 13,
+    "lap_time": "0 days 00:01:20.247000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 25,
+    "position": 13,
+    "lap_time": "0 days 00:01:17.005000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 26,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.780000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 27,
+    "position": 13,
+    "lap_time": "0 days 00:01:17.204000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 28,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.492000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 29,
+    "position": 13,
+    "lap_time": "0 days 00:01:26.676000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 30,
+    "position": 12,
+    "lap_time": "0 days 00:01:43.050000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 31,
+    "position": 12,
+    "lap_time": "0 days 00:01:41.004000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 32,
+    "position": 12,
+    "lap_time": "0 days 00:01:19.429000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 33,
+    "position": 12,
+    "lap_time": "0 days 00:01:20.594000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 34,
+    "position": 12,
+    "lap_time": "0 days 00:01:17.313000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 35,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.941000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 36,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.379000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 37,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.534000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 38,
+    "position": 12,
+    "lap_time": "0 days 00:01:16.536000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 39,
+    "position": 11,
+    "lap_time": "0 days 00:01:16.550000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 40,
+    "position": 11,
+    "lap_time": "0 days 00:01:16.727000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 41,
+    "position": 11,
+    "lap_time": "0 days 00:01:16.624000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 42,
+    "position": 11,
+    "lap_time": "0 days 00:01:16.010000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 43,
+    "position": 11,
+    "lap_time": "0 days 00:01:15.943000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 44,
+    "position": 11,
+    "lap_time": "0 days 00:01:18.606000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 45,
+    "position": 11,
+    "lap_time": "0 days 00:01:31.327000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 46,
+    "position": 11,
+    "lap_time": "0 days 00:01:17.189000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 47,
+    "position": 11,
+    "lap_time": "0 days 00:01:16.428000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 48,
+    "position": 11,
+    "lap_time": "0 days 00:01:17.053000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 49,
+    "position": 11,
+    "lap_time": "0 days 00:01:16.264000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 50,
+    "position": 11,
+    "lap_time": "0 days 00:01:15.801000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 51,
+    "position": 13,
+    "lap_time": "0 days 00:02:00.121000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 52,
+    "position": 13,
+    "lap_time": "0 days 00:01:35.146000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 53,
+    "position": 13,
+    "lap_time": "0 days 00:01:18.397000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 54,
+    "position": 13,
+    "lap_time": "0 days 00:01:17.137000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 55,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.686000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 56,
+    "position": 13,
+    "lap_time": "0 days 00:01:15.934000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 57,
+    "position": 13,
+    "lap_time": "0 days 00:01:15.655000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 58,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.439000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 59,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.208000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 60,
+    "position": 13,
+    "lap_time": "0 days 00:01:17.477000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 61,
+    "position": 13,
+    "lap_time": "0 days 00:01:15.456000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 62,
+    "position": 13,
+    "lap_time": "0 days 00:01:16.343000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 63,
+    "position": 12,
+    "lap_time": "0 days 00:01:15.883000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 64,
+    "position": 11,
+    "lap_time": "0 days 00:01:15.942000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 65,
+    "position": 11,
+    "lap_time": "0 days 00:01:16.575000"
+  },
+  {
+    "driver": "PIA",
+    "lap": 66,
+    "position": 11,
+    "lap_time": "0 days 00:01:18.470000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 1,
+    "position": 11,
+    "lap_time": "0 days 00:01:35.294000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 2,
+    "position": 9,
+    "lap_time": "0 days 00:01:23.857000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 3,
+    "position": 9,
+    "lap_time": "0 days 00:01:21.748000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 4,
+    "position": 9,
+    "lap_time": "0 days 00:01:21.581000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 5,
+    "position": 9,
+    "lap_time": "0 days 00:01:20.063000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 6,
+    "position": 9,
+    "lap_time": "0 days 00:01:19.321000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 7,
+    "position": 9,
+    "lap_time": "0 days 00:01:19.630000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 8,
+    "position": 9,
+    "lap_time": "0 days 00:01:18.890000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 9,
+    "position": 9,
+    "lap_time": "0 days 00:01:18.093000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 10,
+    "position": 9,
+    "lap_time": "0 days 00:01:17.929000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 11,
+    "position": 11,
+    "lap_time": "0 days 00:01:19.752000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 12,
+    "position": 11,
+    "lap_time": "0 days 00:01:20.302000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 13,
+    "position": 11,
+    "lap_time": "0 days 00:01:18.524000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 14,
+    "position": 11,
+    "lap_time": "0 days 00:01:18.205000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 15,
+    "position": 10,
+    "lap_time": "0 days 00:01:17.509000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 16,
+    "position": 10,
+    "lap_time": "0 days 00:01:18.120000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 17,
+    "position": 10,
+    "lap_time": "0 days 00:01:17.520000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 18,
+    "position": 10,
+    "lap_time": "0 days 00:01:17.463000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 19,
+    "position": 10,
+    "lap_time": "0 days 00:01:17.589000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 20,
+    "position": 10,
+    "lap_time": "0 days 00:01:17.646000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 21,
+    "position": 10,
+    "lap_time": "0 days 00:01:17.485000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 22,
+    "position": 10,
+    "lap_time": "0 days 00:01:17.450000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 23,
+    "position": 10,
+    "lap_time": "0 days 00:01:17.629000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 24,
+    "position": 10,
+    "lap_time": "0 days 00:01:17.264000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 25,
+    "position": 10,
+    "lap_time": "0 days 00:01:17.397000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 26,
+    "position": 10,
+    "lap_time": "0 days 00:01:17.519000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 27,
+    "position": 10,
+    "lap_time": "0 days 00:01:17.670000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 28,
+    "position": 10,
+    "lap_time": "0 days 00:01:17.374000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 29,
+    "position": 10,
+    "lap_time": "0 days 00:01:17.283000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 30,
+    "position": 11,
+    "lap_time": "0 days 00:02:13.826000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 31,
+    "position": 11,
+    "lap_time": "0 days 00:01:41.901000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 32,
+    "position": 11,
+    "lap_time": "0 days 00:01:19.115000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 33,
+    "position": 11,
+    "lap_time": "0 days 00:01:19.528000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 34,
+    "position": 11,
+    "lap_time": "0 days 00:01:17.265000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 35,
+    "position": 11,
+    "lap_time": "0 days 00:01:17.425000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 36,
+    "position": 11,
+    "lap_time": "0 days 00:01:16.870000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 37,
+    "position": 11,
+    "lap_time": "0 days 00:01:18.083000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 38,
+    "position": 11,
+    "lap_time": "0 days 00:01:16.736000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 39,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.558000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 40,
+    "position": 10,
+    "lap_time": "0 days 00:01:17.257000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 41,
+    "position": 10,
+    "lap_time": "0 days 00:01:18.957000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 42,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.677000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 43,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.481000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 44,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.490000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 45,
+    "position": 10,
+    "lap_time": "0 days 00:01:31.974000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 46,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.852000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 47,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.695000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 48,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.592000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 49,
+    "position": 10,
+    "lap_time": "0 days 00:01:17.743000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 50,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.581000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 51,
+    "position": 10,
+    "lap_time": "0 days 00:01:32.476000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 52,
+    "position": 10,
+    "lap_time": "0 days 00:01:38.186000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 53,
+    "position": 10,
+    "lap_time": "0 days 00:01:18.029000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 54,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.912000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 55,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.488000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 56,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.293000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 57,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.270000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 58,
+    "position": 10,
+    "lap_time": "0 days 00:01:17.322000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 59,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.750000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 60,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.503000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 61,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.572000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 62,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.663000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 63,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.376000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 64,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.002000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 65,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.189000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 66,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.015000"
+  },
+  {
+    "driver": "BEA",
+    "lap": 67,
+    "position": 10,
+    "lap_time": "0 days 00:01:16.048000"
+  }
+]

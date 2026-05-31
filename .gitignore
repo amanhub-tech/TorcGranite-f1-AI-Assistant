@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+venv/
+
+node_modules/
+frontend/node_modules/
+
+.env
+*.log
+
+docker-data/
+
+.vscode/
+
+frontend/public/race.mp4
